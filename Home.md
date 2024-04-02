@@ -1,0 +1,1 @@
+**Welcome to CommuniCraft - Building Bridges Through Collaborative Craftsmanship! It's a platform that connects people with the joy of hands-on creation and fosters meaningful connections through collaborative craft projects.**
